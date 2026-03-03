@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+input {
+    width: 80px;
+    padding: 8px;
+    margin: 10px;
+    text-align: center;
+}
+
+#display {
+    font-size: 60px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+#message {
+    color: red;
+    font-weight: bold;
+}
